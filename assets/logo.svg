@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Safe Place logo">
+  <path d="M10 30a22 22 0 0 1 44 0" fill="none" stroke="var(--logo-arc, #C48A78)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M32 40c-7-5-11-9-11-14a5.5 5.5 0 0 1 11-2 5.5 5.5 0 0 1 11 2c0 5-4 9-11 14z" fill="var(--logo-heart, #C48A78)"/>
+  <path d="M6 32c2 0 4 2 6 6 3 6 9 10 15 12l3 1v8c-9-1-17-6-21-13-2-4-3-9-3-14z" fill="var(--logo-hand, #93AE9F)"/>
+  <path d="M58 32c-2 0-4 2-6 6-3 6-9 10-15 12l-3 1v8c9-1 17-6 21-13 2-4 3-9 3-14z" fill="var(--logo-hand, #93AE9F)"/>
+</svg>
