@@ -1,0 +1,11 @@
+server
+node_modules
+.git
+.wrangler
+.dev.vars
+package.json
+package-lock.json
+wrangler.toml
+*.md
+desktop.png
+mobile.png

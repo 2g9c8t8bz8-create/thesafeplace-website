@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Moment for You · Private experiences · The Safe Place</title>
+  <meta name="description" content="A dedicated space for meaningful conversations, fresh perspectives and personal reflection, centred entirely around you. Private experiences in Zürich, online, or as a Walk & Talk.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <meta property="og:title" content="A Moment for You · The Safe Place">
+  <meta property="og:description" content="A dedicated space for meaningful conversations, fresh perspectives and personal reflection, centred entirely around you.">
+  <meta property="og:image" content="assets/connection.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body class="booking-page">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>The Safe Place</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#events">Events</a>
+      <a href="book.html" class="active">Private Experiences</a>
+      <a href="#book" class="btn btn-primary">Book Your Moment</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="bk-hero">
+    <div class="blob a"></div><div class="blob b"></div>
+    <div class="wrap bk-hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">Private experiences</p>
+        <h1>A Moment for You.</h1>
+        <p class="lead">A dedicated space for meaningful conversations, fresh perspectives and personal reflection — centred entirely around you.</p>
+        <p class="bk-intro">Our community gatherings are, and will always be, at the heart of The Safe Place. Sometimes, though, you may simply want unhurried time that is entirely your own. A private experience offers exactly that: a calm, one-to-one space alongside the circles, walks and conversations you already know, so you can choose whatever feels right for you, whenever it feels right.</p>
+        <div class="actions">
+          <a href="#book" class="btn btn-primary">Book Your Moment <span class="arrow"></span></a>
+          <a href="#experience" class="btn btn-outline">Explore the Experience</a>
+        </div>
+      </div>
+      <div class="oval reveal">
+        <div class="frame"><img src="assets/connection.jpg" alt="Two women sharing a warm conversation over tea"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The experience -->
+  <section class="bk-experience" id="experience">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow sage">The experience</p>
+        <h2>Time that is entirely yours.</h2>
+        <p class="bk-sub">No agenda you have to follow and nothing you need to prepare. Just an honest, warm conversation at your pace, in a setting where you can feel at ease.</p>
+      </div>
+      <div class="bk-feature-grid">
+        <div class="bk-feature reveal">
+          <span class="bk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+          <h3>Genuinely heard</h3>
+          <p>Space to say what is on your mind, without judgement and without being rushed.</p>
+        </div>
+        <div class="bk-feature reveal">
+          <span class="bk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+          <h3>Unhurried time</h3>
+          <p>An hour, or an hour and a half, set aside only for you and what matters to you right now.</p>
+        </div>
+        <div class="bk-feature reveal">
+          <span class="bk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18c4-1 6-5 8-9s4-5 8-5"/><circle cx="6" cy="17" r="1.5"/><circle cx="18" cy="5" r="1.5"/></svg></span>
+          <h3>Fresh perspectives</h3>
+          <p>Gentle questions and a new angle that can help you see your next step more clearly.</p>
+        </div>
+      </div>
+      <div class="bk-formats reveal">
+        <div><strong>In person in Zürich</strong><span>A calm, private setting.</span></div>
+        <div><strong>Online video conversation</strong><span>From wherever you feel at home.</span></div>
+        <div><strong>Walk &amp; Talk in Zürich</strong><span>A conversation in motion, outdoors.</span></div>
+      </div>
+      <p class="bk-note reveal">The Safe Place offers non-clinical, supportive conversations. They are not psychotherapy, psychological treatment or a crisis service. If you are in crisis in Switzerland, please call 144 or Die Dargebotene Hand on 143.</p>
+    </div>
+  </section>
+
+  <!-- Booking flow -->
+  <section class="bk-flow" id="book">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">Book your moment</p>
+        <h2>Let's find a time for you.</h2>
+      </div>
+
+      <ol class="bk-progress" aria-label="Booking progress">
+        <li data-step="1"><span>1</span><em>Experience</em></li>
+        <li data-step="2"><span>2</span><em>Format</em></li>
+        <li data-step="3"><span>3</span><em>Date &amp; time</em></li>
+        <li data-step="4"><span>4</span><em>Your focus</em></li>
+        <li data-step="5"><span>5</span><em>Details</em></li>
+        <li data-step="6"><span>6</span><em>Payment</em></li>
+        <li data-step="7"><span>7</span><em>Confirmation</em></li>
+      </ol>
+
+      <div class="bk-card" aria-live="polite">
+        <div class="bk-hold" id="hold-banner" hidden></div>
+        <div class="bk-error" id="flow-error" role="alert" hidden></div>
+
+        <!-- Step 1 -->
+        <div class="bk-step" data-step="1">
+          <h3>Choose your experience</h3>
+          <p class="bk-hint">Every experience is a private, one-to-one conversation. There are no subscriptions, and nothing renews automatically.</p>
+          <div class="bk-options" id="type-list"><p class="bk-loading">Loading…</p></div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bk-step" data-step="2" hidden>
+          <h3>Choose your preferred format</h3>
+          <p class="bk-hint">Wherever you feel most at ease.</p>
+          <div class="bk-options" id="format-list"></div>
+          <div class="bk-nav"><button class="btn btn-ghost" data-back>Back</button></div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bk-step" data-step="3" hidden>
+          <h3>Choose your date and time</h3>
+          <p class="bk-hint">All times are shown in Zurich time.</p>
+          <div id="calendar"></div>
+          <div class="bk-nav">
+            <button class="btn btn-ghost" data-back>Back</button>
+            <button class="btn btn-primary" id="to-step-4" disabled>Continue <span class="arrow"></span></button>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bk-step" data-step="4" hidden>
+          <h3>What would you like to get out of your time at The Safe Place?</h3>
+          <p class="bk-hint">Optional. Choose as many as you like, or none at all. There is no need to share anything personal here.</p>
+          <div class="bk-chips" id="intention-list"></div>
+          <div class="bk-nav">
+            <button class="btn btn-ghost" data-back>Back</button>
+            <button class="btn btn-primary" data-next>Continue <span class="arrow"></span></button>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <form class="bk-step" data-step="5" id="details-form" hidden novalidate>
+          <h3>Your details</h3>
+          <p class="bk-hint">Only what we need to confirm your appointment. No account needed.</p>
+          <div class="bk-fields">
+            <div><label for="f-first">First name</label><input id="f-first" name="firstName" autocomplete="given-name" required maxlength="80"></div>
+            <div><label for="f-last">Last name</label><input id="f-last" name="lastName" autocomplete="family-name" required maxlength="80"></div>
+            <div><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+            <div><label for="f-phone">Phone number <small>(optional)</small></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="25"></div>
+            <div><label for="f-lang">Preferred language</label>
+              <select id="f-lang" name="language">
+                <option value="en">English</option>
+                <option value="de">Deutsch</option>
+                <option value="hu">Magyar</option>
+              </select>
+            </div>
+          </div>
+          <input type="text" name="website" class="bk-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="bk-policy" id="policy-text"></div>
+          <label class="bk-check"><input type="checkbox" name="acceptTerms" required> <span>I have read and accept the <a href="terms.html" target="_blank">booking and cancellation terms</a>.</span></label>
+          <label class="bk-check"><input type="checkbox" name="ackNonclinical" required> <span>I understand that this is a non-clinical experience and not psychotherapy, psychological treatment or a crisis service.</span></label>
+          <p class="bk-small">We treat your details with care. See our <a href="privacy.html" target="_blank">privacy policy</a>.</p>
+          <div class="bk-nav">
+            <button type="button" class="btn btn-ghost" data-back>Back</button>
+            <button type="submit" class="btn btn-primary">Continue <span class="arrow"></span></button>
+          </div>
+        </form>
+
+        <!-- Step 6 -->
+        <div class="bk-step" data-step="6" hidden>
+          <h3>Payment</h3>
+          <div class="bk-summary" id="summary"></div>
+          <p class="bk-hint">Choose how you would like to pay. Your time is reserved now; it is confirmed once your payment has arrived.</p>
+          <div class="bk-options" id="payment-list"></div>
+          <div class="bk-nav">
+            <button class="btn btn-ghost" data-back>Back</button>
+            <button class="btn btn-primary" id="submit-booking">Reserve my moment <span class="arrow"></span></button>
+          </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="bk-step" data-step="7" hidden>
+          <div id="confirmation"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bk-faq">
+    <div class="wrap">
+      <div class="center"><p class="eyebrow sage">Good to know</p><h2>Questions you might have.</h2></div>
+      <div class="bk-faq-list">
+        <details><summary>Is this therapy or coaching?</summary><p>No. The Safe Place offers supportive, non-clinical conversations. They are not psychotherapy, psychological treatment or a crisis service, and they do not replace professional care if you need it.</p></details>
+        <details><summary>What happens in my first experience?</summary><p>We simply get to know each other. You decide what you would like to talk about, and how much you share. Many people choose the Introductory Experience to see how it feels.</p></details>
+        <details><summary>Do I need to prepare anything?</summary><p>Nothing at all. Come as you are.</p></details>
+        <details><summary>How do I pay?</summary><p>By bank transfer with a Swiss QR invoice, or with TWINT where available. Your time is reserved straight away and confirmed as soon as your payment has arrived.</p></details>
+        <details><summary>Can I change or cancel my booking?</summary><p id="faq-policy">You can reschedule or cancel free of charge up to 24 hours before your appointment, using the link in your confirmation email.</p></details>
+        <details><summary>Will I still be welcome at community gatherings?</summary><p>Of course. Private experiences are an additional option, never a replacement. Our gatherings remain the heart of The Safe Place.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>The Safe Place</span></a>
+        <p>A welcoming community for genuine connection, friendship, and meaningful moments. Everyone is welcome here.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#events">Events</a></li>
+          <li><a href="book.html">Private Experiences</a></li>
+          <li><a href="terms.html">Booking terms</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a class="mail" href="mailto:hello@thesafeplace.eu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@thesafeplace.eu</a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> The Safe Place. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script type="module" src="booking.js"></script>
+</body>
+</html>
