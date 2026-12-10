@@ -1,0 +1,20 @@
+{
+  "name": "thesafeplace-website",
+  "private": true,
+  "type": "module",
+  "description": "The Safe Place website and appointment booking system",
+  "scripts": {
+    "dev": "node server/src/node-server.js",
+    "test": "node --test server/test/*.test.js",
+    "cf:dev": "wrangler dev",
+    "cf:migrate": "wrangler d1 migrations apply safeplace-booking --remote",
+    "cf:deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": { "node": ">=22.13" }
+}

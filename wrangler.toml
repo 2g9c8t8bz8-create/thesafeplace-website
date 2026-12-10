@@ -1,0 +1,33 @@
+# Cloudflare Workers configuration for thesafeplace.eu (website + booking system).
+# Free plan: Workers (100k requests/day), D1 database (5 GB), Cron Triggers.
+name = "thesafeplace"
+main = "server/src/worker.js"
+compatibility_date = "2026-11-01"
+
+# The whole website is served as static assets; /api/* goes to the Worker.
+[assets]
+directory = "."
+binding = "ASSETS"
+not_found_handling = "none"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "safeplace-booking"
+database_id = "REPLACE_WITH_DATABASE_ID"   # printed by: npx wrangler d1 create safeplace-booking --location weur
+migrations_dir = "server/migrations"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+PUBLIC_BASE_URL = "https://thesafeplace.eu"
+EMAIL_FROM = "The Safe Place <bookings@thesafeplace.eu>"
+
+# Secrets (set with `npx wrangler secret put NAME`, never committed):
+#   LINK_SECRET                  random 48+ characters, signs booking-management links
+#   ADMIN_SETUP_TOKEN            one-time code to create the first admin account
+#   RESEND_API_KEY               e-mail sending (resend.com, free plan)
+#   GOOGLE_SERVICE_ACCOUNT_JSON  optional, Google Calendar sync
+#   STRIPE_SECRET_KEY            optional, card payments (off by default)
+#   STRIPE_WEBHOOK_SECRET        optional, card payments
